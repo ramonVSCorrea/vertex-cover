@@ -15,7 +15,7 @@ Projeto LaTeX **autocontido**, no **template oficial SBC v2017**, sobre Branch a
 4. Defina **`main.tex` da raiz** como documento principal.
 5. Selecione o compilador **pdfLaTeX** e clique em **Recompile**.
 
-O Overleaf executa o BibTeX automaticamente pelo fluxo de compilação. Não são necessários Java, shell escape, acesso à aplicação ou caminhos externos para gerar o PDF: tabelas, imagens, fontes das listagens e bibliografia já estão no ZIP.
+O Overleaf executa o BibTeX automaticamente pelo fluxo de compilação. Não são necessários Java, shell escape, acesso à aplicação ou caminhos externos para gerar o PDF: tabelas, imagens e bibliografia já estão no ZIP. O anexo apresenta um resumo do código e aponta para o [repositório no GitHub](https://github.com/ramonVSCorrea/vertex-cover.git), sem reproduzir os fontes no PDF.
 
 A compilação foi verificada **localmente**, com pdfLaTeX/BibTeX do MiKTeX; o projeto também é compilado após extrair o ZIP em outra pasta. Não houve publicação nem compilação dentro de uma conta Overleaf.
 
@@ -43,7 +43,7 @@ relatorio/
 ├── sections/                       As seis seções principais do artigo
 ├── tables/                         Tabelas derivadas dos CSVs reais
 ├── figures/                        Seis PNGs copiados sem alteração
-├── appendices/                     Código-fonte e reprodutibilidade
+├── appendices/                     Resumo do código, link e reprodutibilidade
 ├── codigo/
 │   ├── src/                        Cópias literais de todos os fontes Java
 │   └── tests/                      TestRunner.java completo
@@ -76,7 +76,7 @@ pdflatex -interaction=nonstopmode -halt-on-error main.tex
 pdflatex -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-Se uma compilação modificar a paginação das referências, execute pdfLaTeX mais uma vez. O atalho faz essa passagem adicional. O PDF inclui os anexos de código; não foi informado um limite de páginas para a entrega.
+Se uma compilação modificar a paginação das referências, execute pdfLaTeX mais uma vez. O atalho faz essa passagem adicional. O PDF inclui o anexo com o link do código, sem listagens integrais; não foi informado um limite de páginas para a entrega.
 
 ## ☕ Auditoria e regeneração das tabelas (opcional)
 
@@ -106,7 +106,7 @@ As imagens de exemplo em `template-original/` pertencem somente à cópia do tem
 - O idioma `brazilian` é o nome atual da opção de português brasileiro do Babel, evitando o alias obsoleto `brazil`.
 - O `main.tex` contém **um token neutro de compatibilidade em um hook**, porque o estilo v2017 omite o argumento falso de uma verificação de `hyperref`. Isso evita que versões atuais consumam um comando do Babel; **não altera o estilo oficial nem sua aparência**.
 - As iniciais intermediárias dos autores mantêm todos na mesma linha. Os nomes completos estão nos metadados do PDF e neste README.
-- Não foram inventados e-mails, campus, endereço postal ou links de GitHub/Overleaf do grupo. Adicione esses dados somente se forem fornecidos e confirmados.
+- Não foram inventados e-mails, campus, endereço postal ou link do Overleaf do grupo. O link do GitHub foi informado pelo usuário.
 
 ## ✅ Rastreabilidade e conferência
 

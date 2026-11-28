@@ -2,8 +2,9 @@
 \section{Anexo de reprodutibilidade e rastreabilidade}
 \label{app:reproducibility}
 
-O projeto LaTeX é autocontido: as entradas das figuras, tabelas,
-listagens e bibliografia são locais. \path{dados/benchmark.csv}
+O projeto LaTeX é autocontido para compilar o PDF: as entradas das figuras,
+tabelas e bibliografia são locais. O código da aplicação está disponível
+no repositório indicado no Anexo~\ref{app:source}. \path{dados/benchmark.csv}
 e \path{dados/benchmark-runs.csv} são cópias literais dos CSVs
 analisados; \path{dados/instancias/} contém os grafos e o
 manifesto. Os seis PNGs em \path{figures/} são os originais
@@ -77,6 +78,5 @@ pdflatex -interaction=nonstopmode -halt-on-error main.tex
 Os nomes completos dos autores constam dos metadados do
 PDF e do README; a linha do título utiliza iniciais
 intermediárias para manter os três autores em uma linha.
-O pacote eletrônico permite conferir os dados e os
-fontes independentemente da publicação posterior em um
-repositório ou projeto compartilhado.
+O pacote eletrônico permite conferir os dados analisados;
+o código-fonte pode ser consultado no repositório do projeto.

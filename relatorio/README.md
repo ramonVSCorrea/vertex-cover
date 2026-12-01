@@ -17,6 +17,8 @@ Projeto LaTeX **autocontido**, no **template oficial SBC v2017**, sobre Branch a
 
 O Overleaf executa o BibTeX automaticamente pelo fluxo de compilação. Não são necessários Java, shell escape, acesso à aplicação ou caminhos externos para gerar o PDF: tabelas, imagens e bibliografia já estão no ZIP. O anexo apresenta um resumo do código e aponta para o [repositório no GitHub](https://github.com/ramonVSCorrea/vertex-cover.git), sem reproduzir os fontes no PDF.
 
+O `main.pdf` atual tem **23 páginas** (A4). O código-fonte completo acompanha o pacote em `codigo/src/` e `codigo/tests/`; o Anexo A do PDF oferece um link, não listagens integrais. Confirme no enunciado da disciplina se a entrega exige o código no próprio PDF.
+
 A compilação foi verificada **localmente**, com pdfLaTeX/BibTeX do MiKTeX; o projeto também é compilado após extrair o ZIP em outra pasta. Não houve publicação nem compilação dentro de uma conta Overleaf.
 
 ## 🧾 Base experimental escolhida
@@ -121,5 +123,7 @@ Veja:
 - `evidencias/sha256-origens.csv`: hashes das cópias de código, dados e template.
 - `evidencias/preservacao-originais.txt`: conferência dos arquivos existentes da aplicação.
 - `evidencias/compilacao.txt`: resultado da compilação final e observações do ambiente local.
+
+Os registros `evidencias/latex-final.log` e `evidencias/bibtex-final.blg` referem-se a uma versão anterior de 36 páginas; `evidencias/pdfinfo.txt` e o `main.log` local identificam o PDF atual de 23 páginas. Não se deve usar o log anterior para comprovar a paginação atual.
 
 Os testes e os cálculos do relatório são separados da coleta original. A implementação Java e os resultados existentes fora de `relatorio/` foram preservados.

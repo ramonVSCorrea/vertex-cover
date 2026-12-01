@@ -154,7 +154,7 @@ Consequentemente, esgotar a pilha comprova que não há cobertura menor
 que $C^\star$. Somente nesse caso, ou no caso trivial sem arestas,
 retorna-se \texttt{OPTIMAL}. O pior caso permanece exponencial,
 $O(2^{|V|}\operatorname{poly}(|V|,|E|))$; ordenação e limites não
-oferecem garantia de tempo polinomial \cite{fomin2010}.
+oferecem garantia de tempo polinomial \cite{feofiloff2023fpt}.
 
 O controle usa \texttt{System.nanoTime()}. Há verificações antes dos
 estados e a cada bloco de até 1\,024 iterações em laços internos
@@ -202,7 +202,7 @@ de modo que
   |M|\leq\OPT(G),\qquad |C|=2|M|\leq2\OPT(G).
   \label{eq:factor}
 \end{equation}
-Isso demonstra a garantia de fator~2 \cite{cormen2022,vazirani2001}.
+Isso demonstra a garantia de fator~2 \cite{feofiloff2023aproximacao}.
 O tempo é $O(|V|+|E|)$ e o espaço adicional para marcações e matching
 é $O(|V|)$. O status é \texttt{APPROXIMATE}, mesmo se a cardinalidade
 coincidir com o ótimo.

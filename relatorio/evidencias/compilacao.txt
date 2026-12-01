@@ -1,40 +1,32 @@
 VALIDAÇÃO LOCAL DO RELATÓRIO SBC
 ==============================
-Compilação anterior registrada em 15/11/2026; PDF atual gerado em 28/11/2026.
 Documento principal: main.tex
 Compilador: pdfLaTeX / pdfTeX 1.40.28, MiKTeX 25.12
 Bibliografia: BibTeX 0.99e, arquivo sbc.bst original
 
-Sequência executada por compilar.cmd:
+Sequência executada na versão atual:
   pdflatex -interaction=nonstopmode -halt-on-error -file-line-error main.tex
   bibtex main
   pdflatex -interaction=nonstopmode -halt-on-error -file-line-error main.tex
   pdflatex -interaction=nonstopmode -halt-on-error -file-line-error main.tex
   pdflatex -interaction=nonstopmode -halt-on-error -file-line-error main.tex
 
-Resultado da compilação anterior (15/11/2026):
-  SUCESSO: main.pdf de 36 páginas, papel A4, substituído posteriormente.
+Resultado:
+  SUCESSO: main.pdf, 36 páginas, papel A4, com oito arquivos Java centrais
+  integrais e um trecho identificado do TestRunner.java no Anexo A.
+  main.log registra "Output written on main.pdf (36 pages, 771206 bytes)".
   Sem referências/citações indefinidas, caracteres ausentes, rótulos duplicados
-  ou caixas Overfull naquele log final.
-  Abstract e resumo: oito linhas cada, ambos na primeira página daquela versão.
-  16 grupos de testes Java aprovados em cópias dos fontes.
-  Auditoria dos CSVs e dos campos das medianas concluída.
-  Original Java, dados e documentação preservados: ver preservacao-originais.txt.
-
-Versão atual conferida:
-  relatorio/main.pdf: 23 páginas, A4, 604687 bytes, criado em 28/11/2026.
-  Metadados atuais em pdfinfo.txt; main.log local registra "23 pages".
-  O Anexo A contém um link para o repositório e um resumo da implementação,
-  não os arquivos Java completos nem um trecho dos testes no próprio PDF.
-  Os arquivos Java completos seguem no pacote eletrônico em codigo/.
-  Esta atualização documental não reexecuta nem certifica uma compilação nova.
+  ou caixas Overfull no log final. O script ferramentas/validar.ps1 passou.
+  Bibliografia: cinco páginas didáticas em português do IME-USP e duas
+  fontes primárias; nenhuma entrada de livro completo.
+  O benchmark original não foi reexecutado nem alterado.
 
 Arquivos de evidência:
-  latex-final.log       Log histórico do pdfLaTeX (versão de 36 páginas).
-  bibtex-final.blg      Log histórico do BibTeX.
-  pdfinfo.txt           Metadados do PDF atual (23 páginas).
-  testes-java.txt       Execução real dos 16 grupos de testes.
-  auditoria-dados.txt   Auditoria e estatísticas dos CSVs.
+  latex-final.log       Cópia do log da compilação atual com listagens.
+  bibtex-final.blg      Cópia do log do BibTeX da compilação atual.
+  pdfinfo.txt           Metadados do PDF atual de 36 páginas.
+  testes-java.txt       Registro dos 16 grupos de testes Java já executados.
+  auditoria-dados.txt   Auditoria e estatísticas dos CSVs originais.
   sha256-origens.csv    Integridade das cópias do material original.
 
 Compatibilidade:
@@ -44,25 +36,15 @@ Compatibilidade:
   Babel utiliza a opção atual brazilian e English no abstract.
 
 Observações não bloqueantes:
-  O log histórico de 36 páginas contém oito avisos Underfull vbox; essa
-  contagem não deve ser atribuída automaticamente ao PDF atual.
-  O MiKTeX informa que suas atualizações globais ainda não foram verificadas;
-  isso não impediu a compilação. Nenhuma atualização global foi realizada.
+  O log atual contém oito avisos Underfull vbox, sem conteúdo fora das
+  margens; o flushbottom oficial foi preservado.
+  O MiKTeX local informa que suas atualizações globais ainda não foram
+  verificadas; isso não impediu a compilação.
+  Nenhuma publicação ou compilação em uma conta Overleaf foi alegada.
 
-A conferência adicional de extração do ZIP e compilação autocontida
-é registrada ao final deste arquivo após sua execução.
-
-VALIDAÇÃO HISTÓRICA DO ZIP EXTRAÍDO
+VALIDAÇÃO DO ZIP EXTRAÍDO
 ========================
-Na validação anterior, relatorio-overleaf.zip foi extraído em uma pasta independente
-sob Temp/opencode/vertex-cover-overleaf-4d912f62f8cd47b6982e8c654ccd2c0d.
-Nessa pasta foram executados compilar.cmd e ferramentas/validar.ps1.
-Resultado daquela versão: PDF A4 de 36 páginas; integridade, arquivos locais,
-citações e referências cruzadas conferidos, sem dependência dos
-diretórios da aplicação original.
-
-O pacote final contém 304 arquivos com caminhos relativos portáteis.
-Após esta anotação, somente este registro de validação foi atualizado
-no ZIP; as entradas usadas pela compilação são as mesmas verificadas
-na extração. Não foi alegada publicação em uma conta Overleaf.
-A versão atual do PDF (23 páginas) não foi recompilada do ZIP nesta atualização.
+O relatorio-overleaf.zip atualizado foi extraído em pasta independente.
+A sequência pdfLaTeX, BibTeX e mais três passagens de pdfLaTeX gerou
+um PDF A4 de 36 páginas. ferramentas/validar.ps1 aprovou as cópias,
+dependências locais, referências e o log final da compilação extraída.

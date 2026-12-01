@@ -7,7 +7,7 @@ determinadas restrições. A quantidade de alternativas pode crescer
 exponencialmente com a entrada. Nesses casos, a escolha de uma estratégia
 algorítmica não envolve apenas obter uma solução: é preciso considerar
 o tempo disponível, a qualidade exigida e a possibilidade de demonstrar
-que não existe solução melhor \cite{cormen2022,fomin2010}.
+que não existe solução melhor \cite{feofiloff2020cobertura,feofiloff2023fpt}.
 
 O Problema da Cobertura Mínima por Vértices, ou \emph{Minimum Vertex Cover},
 expressa essa tensão de forma particularmente clara. Dado um grafo, deseja-se
@@ -16,7 +16,7 @@ extremidade de cada aresta. Essa condição permite modelar, sob hipóteses
 apropriadas, a seleção de pontos para observar conexões, inspecionar
 ligações de uma infraestrutura ou instrumentar relações entre componentes.
 A versão de decisão é NP-completa, enquanto a versão de otimização é
-NP-difícil \cite{karp1972,garey1979}.
+NP-difícil \cite{karp1972,feofiloff2021complexidade}.
 
 A dificuldade no pior caso não impede estudar algoritmos exatos úteis em
 instâncias limitadas. A técnica Branch and Bound organiza uma busca e
@@ -24,7 +24,7 @@ elimina ramos quando limites demonstram que eles não podem melhorar a
 solução conhecida. Em contraste, algoritmos aproximados podem obter
 rapidamente uma cobertura válida com uma garantia matemática sobre sua
 cardinalidade. O método por emparelhamento maximal oferece garantia de
-fator~2 \cite{cormen2022,vazirani2001}. São propostas com compromissos
+fator~2 \cite{feofiloff2023aproximacao}. São propostas com compromissos
 distintos, cuja comparação exige não confundir uma boa solução com uma
 prova de otimalidade.
 
@@ -42,4 +42,4 @@ NP-Completude e outras abordagens. A Seção~\ref{sec:methodology} descreve
 a implementação, os testes e o protocolo. As Seções~\ref{sec:results}
 e~\ref{sec:analysis} apresentam e analisam os resultados, respectivamente.
 A Seção~\ref{sec:conclusion} sintetiza as conclusões. Os anexos apresentam
-um resumo da implementação, o link do código-fonte e instruções de reprodução.
+listagens dos arquivos centrais, um trecho dos testes e instruções de reprodução.

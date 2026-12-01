@@ -15,9 +15,9 @@ Projeto LaTeX **autocontido**, no **template oficial SBC v2017**, sobre Branch a
 4. Defina **`main.tex` da raiz** como documento principal.
 5. Selecione o compilador **pdfLaTeX** e clique em **Recompile**.
 
-O Overleaf executa o BibTeX automaticamente pelo fluxo de compilação. Não são necessários Java, shell escape, acesso à aplicação ou caminhos externos para gerar o PDF: tabelas, imagens e bibliografia já estão no ZIP. O anexo apresenta um resumo do código e aponta para o [repositório no GitHub](https://github.com/ramonVSCorrea/vertex-cover.git), sem reproduzir os fontes no PDF.
+O Overleaf executa o BibTeX automaticamente pelo fluxo de compilação. Não são necessários Java, shell escape, acesso à aplicação ou caminhos externos para gerar o PDF: tabelas, imagens, bibliografia e fontes das listagens já estão no ZIP. O Anexo A reproduz oito arquivos Java centrais integralmente e um trecho identificado dos testes; o código completo também está no pacote e no [repositório no GitHub](https://github.com/ramonVSCorrea/vertex-cover.git).
 
-O `main.pdf` atual tem **23 páginas** (A4). O código-fonte completo acompanha o pacote em `codigo/src/` e `codigo/tests/`; o Anexo A do PDF oferece um link, não listagens integrais. Confirme no enunciado da disciplina se a entrega exige o código no próprio PDF.
+O `main.pdf` atual tem **36 páginas** (A4). Os demais arquivos-fonte e os testes completos acompanham o pacote em `codigo/src/` e `codigo/tests/`.
 
 A compilação foi verificada **localmente**, com pdfLaTeX/BibTeX do MiKTeX; o projeto também é compilado após extrair o ZIP em outra pasta. Não houve publicação nem compilação dentro de uma conta Overleaf.
 
@@ -40,12 +40,12 @@ As tabelas foram calculadas em Java a partir dos CSVs copiados, com mediana supe
 ```text
 relatorio/
 ├── main.tex, main.pdf               Artigo e PDF compilado
-├── references.bib                  Seis referências acadêmicas verificadas
+├── references.bib                  Cinco páginas acadêmicas em português e duas fontes primárias
 ├── sbc-template.sty, sbc.bst         Arquivos oficiais, sem edição
 ├── sections/                       As seis seções principais do artigo
 ├── tables/                         Tabelas derivadas dos CSVs reais
 ├── figures/                        Seis PNGs copiados sem alteração
-├── appendices/                     Resumo do código, link e reprodutibilidade
+├── appendices/                     Listagens de código, link e reprodutibilidade
 ├── codigo/
 │   ├── src/                        Cópias literais de todos os fontes Java
 │   └── tests/                      TestRunner.java completo
@@ -78,7 +78,7 @@ pdflatex -interaction=nonstopmode -halt-on-error main.tex
 pdflatex -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-Se uma compilação modificar a paginação das referências, execute pdfLaTeX mais uma vez. O atalho faz essa passagem adicional. O PDF inclui o anexo com o link do código, sem listagens integrais; não foi informado um limite de páginas para a entrega.
+Se uma compilação modificar a paginação das referências, execute pdfLaTeX mais uma vez. O atalho faz essa passagem adicional. O PDF inclui oito arquivos centrais integrais e um trecho identificado dos testes no anexo; não foi informado um limite de páginas para a entrega.
 
 ## ☕ Auditoria e regeneração das tabelas (opcional)
 
@@ -119,11 +119,11 @@ powershell -NoProfile -File ferramentas/validar.ps1
 Veja:
 
 - `evidencias/checklist.md`: correspondência entre requisitos e seções.
-- `evidencias/referencias-verificadas.md`: fontes das referências e decisões bibliográficas.
+- `evidencias/referencias-verificadas.md`: links conferidos, conteúdos apoiados e decisões bibliográficas.
 - `evidencias/sha256-origens.csv`: hashes das cópias de código, dados e template.
 - `evidencias/preservacao-originais.txt`: conferência dos arquivos existentes da aplicação.
 - `evidencias/compilacao.txt`: resultado da compilação final e observações do ambiente local.
 
-Os registros `evidencias/latex-final.log` e `evidencias/bibtex-final.blg` referem-se a uma versão anterior de 36 páginas; `evidencias/pdfinfo.txt` e o `main.log` local identificam o PDF atual de 23 páginas. Não se deve usar o log anterior para comprovar a paginação atual.
+Os registros `evidencias/latex-final.log`, `evidencias/bibtex-final.blg` e `evidencias/pdfinfo.txt` correspondem à versão atual do PDF com as listagens.
 
 Os testes e os cálculos do relatório são separados da coleta original. A implementação Java e os resultados existentes fora de `relatorio/` foram preservados.

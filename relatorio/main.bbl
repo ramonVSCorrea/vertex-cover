@@ -1,22 +1,44 @@
 \begin{thebibliography}{}
 
-\bibitem[Cormen et~al. 2022]{cormen2022}
-Cormen, T.~H., Leiserson, C.~E., Rivest, R.~L., and Stein, C. (2022).
-\newblock {\em Introduction to Algorithms}.
-\newblock The MIT Press, Cambridge, MA, 4 edition.
+\bibitem[Feofiloff 2019]{feofiloff2019bipartidos}
+Feofiloff, P. (2019).
+\newblock Emparelhamentos em grafos bipartidos.
+\newblock Material didático de Algoritmos para Grafos, IME-USP.
+\newblock Atualizado em 30 set. 2019. Disponível em:
+  \url{https://users.ime.usp.br/~pf/algoritmos_para_grafos/aulas/matching-bipartite.html}.
+  Acesso em: 29 nov. 2026.
 
-\bibitem[Fomin and Kratsch 2010]{fomin2010}
-Fomin, F.~V. and Kratsch, D. (2010).
-\newblock {\em Exact Exponential Algorithms}.
-\newblock Texts in Theoretical Computer Science. An EATCS Series. Springer,
-  Berlin, Heidelberg.
-\newblock DOI: \url{https://doi.org/10.1007/978-3-642-16533-7}.
+\bibitem[Feofiloff 2020]{feofiloff2020cobertura}
+Feofiloff, P. (2020).
+\newblock Coberturas por vértices.
+\newblock Material didático de Análise de Algoritmos, IME-USP.
+\newblock Atualizado em 2 dez. 2020. Disponível em:
+  \url{https://users.ime.usp.br/~pf/analise_de_algoritmos/aulas/v-cover.html}.
+  Acesso em: 14 nov. 2026.
 
-\bibitem[Garey and Johnson 1979]{garey1979}
-Garey, M.~R. and Johnson, D.~S. (1979).
-\newblock {\em Computers and Intractability: A Guide to the Theory of
-  {NP}-Completeness}.
-\newblock W. H. Freeman, San Francisco.
+\bibitem[Feofiloff 2021]{feofiloff2021complexidade}
+Feofiloff, P. (2021).
+\newblock Complexidade e problemas {NP}-completos.
+\newblock Material didático de Análise de Algoritmos, IME-USP.
+\newblock Atualizado em 17 jan. 2021. Disponível em:
+  \url{https://users.ime.usp.br/~pf/analise_de_algoritmos/aulas/NPcompleto.html}.
+  Acesso em: 14 nov. 2026.
+
+\bibitem[Feofiloff 2023a]{feofiloff2023aproximacao}
+Feofiloff, P. (2023a).
+\newblock Coberturas aproximadamente mínimas.
+\newblock Material didático de Análise de Algoritmos, IME-USP.
+\newblock Atualizado em 23 mar. 2023. Disponível em:
+  \url{https://users.ime.usp.br/~pf/analise_de_algoritmos/aulas/v-cover-apx.html}.
+  Acesso em: 20 nov. 2026.
+
+\bibitem[Feofiloff 2023b]{feofiloff2023fpt}
+Feofiloff, P. (2023b).
+\newblock Coberturas pequenas e a classe {FPT}.
+\newblock Material didático de Análise de Algoritmos, IME-USP.
+\newblock Atualizado em 3 mar. 2023. Disponível em:
+  \url{https://users.ime.usp.br/~pf/analise_de_algoritmos/aulas/v-cover-fpt.html}.
+  Acesso em: 14 nov. 2026.
 
 \bibitem[Gilbert 1959]{gilbert1959}
 Gilbert, E.~N. (1959).
@@ -31,10 +53,5 @@ Karp, R.~M. (1972).
   {\em Complexity of Computer Computations}, pages 85--103. Plenum Press, New
   York.
 \newblock DOI: \url{https://doi.org/10.1007/978-1-4684-2001-2_9}.
-
-\bibitem[Vazirani 2001]{vazirani2001}
-Vazirani, V.~V. (2001).
-\newblock {\em Approximation Algorithms}.
-\newblock Springer, Berlin, Heidelberg.
 
 \end{thebibliography}

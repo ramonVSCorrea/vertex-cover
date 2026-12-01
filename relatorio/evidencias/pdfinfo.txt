@@ -1,11 +1,11 @@
-﻿Title:           Uma Análise Experimental de Algoritmos para o Problema da Cobertura Mínima por Vértices
-Subject:         Projeto e Análise de Algoritmos – Java 17 puro – Vertex Cover
+Title:           Uma An├ílise Experimental de Algoritmos para o Problema da Cobertura M├¡nima por V├®rtices
+Subject:         Projeto e An├ílise de Algoritmos ÔÇô Java 17 puro ÔÇô Vertex Cover
 Keywords:        vertex cover, branch and bound, maximal matching, approximation algorithms
-Author:          Ian Pereira Pinto Bomfim; João Miguel de Abreu Constâncio; Ramon Vinícius Silva Corrêa
+Author:          Ian Pereira Pinto Bomfim; Jo├úo Miguel de Abreu Const├óncio; Ramon Vin├¡cius Silva Corr├¬a
 Creator:         LaTeX with hyperref
 Producer:        MiKTeX pdfTeX-1.40.28
-CreationDate:    Sat Nov 28 12:12:30 2026 Hora oficial do Brasil
-ModDate:         Sat Nov 28 12:12:30 2026 Hora oficial do Brasil
+CreationDate:    Tue Dec  1 19:26:49 2026 Hora oficial do Brasil
+ModDate:         Tue Dec  1 19:26:49 2026 Hora oficial do Brasil
 Custom Metadata: yes
 Metadata Stream: no
 Tagged:          no
@@ -13,10 +13,10 @@ UserProperties:  no
 Suspects:        no
 Form:            none
 JavaScript:      no
-Pages:           23
+Pages:           36
 Encrypted:       no
 Page size:       595.276 x 841.89 pts (A4)
 Page rot:        0
-File size:       604687 bytes
+File size:       771206 bytes
 Optimized:       no
 PDF version:     1.5

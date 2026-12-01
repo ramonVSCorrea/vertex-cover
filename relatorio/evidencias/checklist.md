@@ -10,10 +10,10 @@
 | Resultados reais | Seção 4 | Sim |
 | Análise dos resultados | Seção 5 | Sim |
 | Conclusão, limitações e trabalhos futuros | Seção 6 | Sim |
-| Referências Bibliográficas | Bibliografia SBC após a conclusão, seis obras citadas | Sim |
-| Acesso ao código-fonte | Anexo A com link para o repositório; cópias completas em `codigo/src/` e `codigo/tests/` no pacote eletrônico | Sim, como link e arquivos separados; não há listagens integrais no PDF |
+| Referências Bibliográficas | Bibliografia SBC após a conclusão, cinco páginas didáticas em português e duas fontes primárias citadas | Sim |
+| Anexos com código-fonte | Anexo A: oito arquivos centrais integrais e trecho identificado dos testes; todos os fontes em `codigo/src/` e `codigo/tests/` no pacote eletrônico | Sim |
 
-A bibliografia permanece sem numeração de seção, conforme o mecanismo oficial do template. O `main.pdf` atual tem **23 páginas** em A4 (conferido com `pdfinfo`). O anexo do PDF apresenta o link do código e instruções de reprodução, não o código integral. Não foi informado limite de páginas. A exigência de incluir o código integral no próprio PDF depende do enunciado completo e não pode ser confirmada apenas pela rubrica.
+A bibliografia permanece sem numeração de seção, conforme o mecanismo oficial do template. O `main.pdf` atual tem **36 páginas** em A4 (conferido com `pdfinfo`). Os anexos contêm listagens dos arquivos centrais, trecho dos testes e instruções de reprodução; os demais fontes estão no pacote eletrônico. Não foi informado limite de páginas.
 
 ## Conteúdo técnico e experimental
 
@@ -49,8 +49,8 @@ A bibliografia permanece sem numeração de seção, conforme o mecanismo oficia
 - [x] Grafos aleatórios regenerados das sementes e aproximação reproduzida para conferir cardinalidades.
 - [x] Flags de validade auditadas; reconhecida a impossibilidade de reconstruir as soluções exatas somente das cardinalidades do CSV.
 - [x] Fontes da aplicação preservados; os 17 arquivos Java do pacote correspondem aos existentes.
-- [x] O PDF atual não contém listagens integrais de Java: o Anexo A indica o repositório; fontes e testes completos acompanham o projeto em `codigo/src/` e `codigo/tests/` e no ZIP do Overleaf.
-- [x] Referências verificadas em fontes acadêmicas/editoriais; nenhum DOI/paginação inventado.
+- [x] Oito arquivos centrais completos no PDF; trecho dos testes identificado como trecho; fontes e testes completos em `codigo/src/` e `codigo/tests/` no ZIP do Overleaf.
+- [x] Cinco páginas em português do IME-USP e duas fontes primárias verificadas em páginas acadêmicas/editoriais; nenhum DOI/paginação inventado.
 - [x] `.sty` e `.bst` oficiais copiados literalmente e conferidos por SHA-256.
 - [x] Conteúdo original de `src/`, `tests/`, `docs/` e `data/` preservado (551 arquivos conferidos).
 
@@ -61,7 +61,7 @@ A bibliografia permanece sem numeração de seção, conforme o mecanismo oficia
 - [x] Abstract em inglês e resumo em português na primeira página: **oito linhas cada**.
 - [x] Referências cruzadas, citações, arquivos locais e rótulos conferidos.
 - [x] Sem `Overfull`, caracteres ausentes, erros fatais, referências/citações indefinidas ou rótulos duplicados no log final.
-- [x] Artigo com título/resumos, algoritmos, tabelas, gráficos, bibliografia, link para o código e instruções de reprodução; sem alegar que o PDF contém listagens integrais.
+- [x] Artigo com título/resumos, algoritmos, tabelas, gráficos, bibliografia, listagens integrais dos arquivos centrais e instruções de reprodução.
 - [x] ZIP montado com caminhos relativos e todas as dependências locais; a conferência de extração/compilação é registrada em `compilacao.txt`.
 
 ## Ressalvas
@@ -69,5 +69,5 @@ A bibliografia permanece sem numeração de seção, conforme o mecanismo oficia
 - Permanecem avisos tipográficos `Underfull \vbox`, associados à distribuição vertical de páginas com quebras e listagens, sem texto cortado ou fora das margens. O `flushbottom` do template foi preservado.
 - O MiKTeX local emite um aviso administrativo de atualizações ainda não verificadas. A distribuição global não foi alterada para produzir o relatório.
 - A compilação é validada localmente e a partir do ZIP extraído; não se afirma ter publicado/compilado numa conta Overleaf.
-- `pdfinfo.txt` descreve o PDF atual; `latex-final.log` e `bibtex-final.blg` guardam registros da compilação anterior de 36 páginas, não comprovam a paginação da versão atual. O `main.log` local registra a versão de 23 páginas.
+- `pdfinfo.txt`, `latex-final.log` e `bibtex-final.blg` correspondem à compilação atual de 36 páginas com as listagens restauradas.
 - Dados pessoais não fornecidos (e-mails, campus/endereço) e links de submissão do grupo não foram inventados.
